@@ -1,4 +1,4 @@
-# 11月21日→19.8M/S|2026年最新免费节点Free V2ray订阅链接地址分享  更新时间 2026-11-21 09:00:27
+# 11月30日→21.8M/S|2026年最新免费节点Free V2ray订阅链接地址分享  更新时间 2026-11-30 10:34:21
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://free-v2ray.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://free-v2ray.github.io/uploads/2026/11/0-20261121.yaml
-- https://free-v2ray.github.io/uploads/2026/11/1-20261121.yaml
-- https://free-v2ray.github.io/uploads/2026/11/2-20261121.yaml
-- https://free-v2ray.github.io/uploads/2026/11/3-20261121.yaml
-- https://free-v2ray.github.io/uploads/2026/11/4-20261121.yaml
+- https://free-v2ray.github.io/uploads/2026/11/0-20261130.yaml
+- https://free-v2ray.github.io/uploads/2026/11/1-20261130.yaml
+- https://free-v2ray.github.io/uploads/2026/11/2-20261130.yaml
+- https://free-v2ray.github.io/uploads/2026/11/3-20261130.yaml
+- https://free-v2ray.github.io/uploads/2026/11/4-20261130.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://free-v2ray.github.io/uploads/2026/11/0-20261121.txt
-- https://free-v2ray.github.io/uploads/2026/11/1-20261121.txt
-- https://free-v2ray.github.io/uploads/2026/11/2-20261121.txt
-- https://free-v2ray.github.io/uploads/2026/11/3-20261121.txt
-- https://free-v2ray.github.io/uploads/2026/11/4-20261121.txt
+- https://free-v2ray.github.io/uploads/2026/11/0-20261130.txt
+- https://free-v2ray.github.io/uploads/2026/11/1-20261130.txt
+- https://free-v2ray.github.io/uploads/2026/11/2-20261130.txt
+- https://free-v2ray.github.io/uploads/2026/11/3-20261130.txt
+- https://free-v2ray.github.io/uploads/2026/11/4-20261130.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://free-v2ray.github.io/uploads/2026/11/20261121.json
+- https://free-v2ray.github.io/uploads/2026/11/20261130.json
 
 ## 更多Clash节点订阅 ：
 
